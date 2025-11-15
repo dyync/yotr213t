@@ -2546,10 +2546,13 @@ custom_html = """
     <style>
         .gradio-container {
             background: #2B6CB0;
-            padding-bottom: 0px !important
+            padding-bottom: 0px !important;
         }
         footer {
             display: none !important;
+        }
+        .mobile-warning { 
+            display: none !important; 
         }
     </style>
 
